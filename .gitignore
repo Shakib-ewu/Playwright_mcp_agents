@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Test output
+test-results/
+playwright-report/
+blob-report/
+allure-results/
+allure-report/
+playwright/.cache/
+
+# Local MCP session files and exploratory screenshots
+.playwright-mcp/
+/*.png
+
+# Secrets and auth state
+.env
+.env.*
+storage-state.json
+playwright/.auth/
+
+# Local tool settings and OS files
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
