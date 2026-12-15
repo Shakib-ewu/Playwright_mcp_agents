@@ -1,0 +1,45 @@
+{
+  "search": {
+    "term": "hoodie",
+    "noMatchTerm": "zzqxnotaproduct"
+  },
+  "collections": {
+    "bestSellers": "/collections/harvard-best-sellers",
+    "bestSellersTitle": "Best Sellers"
+  },
+  "products": {
+    "simple": {
+      "path": "/products/harvard-brass-key-tag",
+      "name": "Harvard Brass Key Tag"
+    },
+    "withOptions": {
+      "path": "/products/harvard-hampton-vintage-seal-applique-hoodie",
+      "name": "Harvard Hampton Vintage Seal Appliqué Hoodie",
+      "option": "Navy"
+    },
+    "membership": {
+      "path": "/products/coop-membership-new",
+      "namePattern": "member"
+    }
+  },
+  "menu": [
+    "Shop Harvard",
+    "Shop MIT",
+    "BOOKS",
+    "About Us",
+    "Join Us",
+    "Events",
+    "The Palmer"
+  ],
+  "filters": {
+    "maxPrice": 30
+  },
+  "forms": {
+    "invalidEmail": "not-an-email"
+  },
+  "viewports": {
+    "desktop": { "width": 1440, "height": 900 },
+    "mobile": { "width": 390, "height": 844 },
+    "tablet": { "width": 768, "height": 1024 }
+  }
+}
